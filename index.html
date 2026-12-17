@@ -18,12 +18,12 @@ button{border:0;border-radius:999px;padding:15px 24px;font:700 14px Arial,sans-s
 #tree3d{display:block;width:100%;height:100%;outline:0}.hint{position:absolute;bottom:12px;left:0;right:0;color:#d5e5d8a8;font:11px Arial,sans-serif;letter-spacing:1px;pointer-events:none}
 .section{margin:40px auto 0;max-width:700px;background:#ffffff0b;border:1px solid #ffffff20;border-radius:24px;padding:26px;text-align:left}
 .section h2{margin:0 0 8px;font-size:26px}.section p{font:14px/1.65 Arial,sans-serif;color:#d8e4d9;margin:0}
-footer{padding:24px;text-align:center;color:#a9bdb0;font:11px Arial,sans-serif;letter-spacing:1px}
+footer{padding:30px 18px 34px;text-align:center;color:#a9bdb0;font:11px Arial,sans-serif;letter-spacing:1px;border-top:1px solid #ffffff16}footer .origin{display:block;color:var(--gold);font:700 12px Arial,sans-serif;letter-spacing:1.8px;margin-bottom:8px}footer .credit{display:block;color:#d8e4d9;font:12px Arial,sans-serif;letter-spacing:.5px;margin-bottom:8px}footer .studio{color:#a9bdb0;font:10px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
 @media(max-width:520px){header{padding:18px}.tag{max-width:130px;text-align:right}main{padding-top:28px}.section{padding:20px}.scene{height:390px}}
 </style>
 </head>
 <body>
-<header><div class="logo">✦ NAVINAZO</div><div class="tag">PEQUEÑOS MENSAJES, GRANDES SONRISAS</div></header>
+<header><div><div class="logo">✦ NAVINAZO</div><div style="font:9px Arial,sans-serif;letter-spacing:1.5px;color:#d8e4d9;margin-top:5px">UN PROYECTO DE EL TACONAZO</div></div><div class="tag">PEQUEÑOS MENSAJES, GRANDES SONRISAS</div></header>
 <main>
 <div class="eyebrow">La magia está por llegar</div>
 <h1>Esta Navidad,<br><span>deja un regalito.</span></h1>
@@ -33,7 +33,7 @@ footer{padding:24px;text-align:center;color:#a9bdb0;font:11px Arial,sans-serif;l
 <canvas id="tree3d"></canvas><div class="hint">✦ ARRASTRA PARA GIRAR EL ÁRBOL ✦</div>
 </div>
 <section class="section" id="como"><h2>🎁 Cada mensaje es un regalo</h2><p>Cuando alguien te escriba, aparecerá una cajita debajo de tu árbol. Si todavía no has recibido mensajes, no habrá regalos. En tu espacio privado encontrarás la sección <strong>«Tus regalos»</strong>, donde estarán guardados hasta la fecha de apertura. Todos se desbloquearán al mismo tiempo.</p></section>
-</main><footer>NAVINAZO · HECHO PARA COMPARTIR LA MAGIA DE LA NAVIDAD</footer>
+</main><footer><span class="origin">EL TACONAZO PRESENTA</span><span class="credit">NAVINAZO · Una iniciativa para compartir la magia de la Navidad</span><span class="studio">Elaborado por Emiliano Studios</span></footer>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const canvas=document.querySelector('#tree3d'), host=canvas.parentElement;
